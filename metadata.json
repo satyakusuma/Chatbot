@@ -1,0 +1,5 @@
+{
+  "name": "AI Engineer Certification Guide",
+  "description": "An interactive guide and chatbot for the AI Engineer certification scheme by LSP Sertifa / BNSP, utilizing Gemini AI to answer specific questions about competencies and requirements.",
+  "requestFramePermissions": []
+}
